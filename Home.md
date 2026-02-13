@@ -23,10 +23,10 @@ https://github.com/user-attachments/assets/c8e3476b-849f-4829-920e-a9d662fbe3af
 * **Description**: A detailed overview of the user's personal achievements.
 
 * **Functionality**: The /progress command generates a summary that includes:
-** Total Attempts: Total count of workouts logged.
-** Personal Best: The maximum duration achieved.
-** Total Time: Cumulative time spent in the plank position.
-** Average Duration: A key metric for assessing stamina growth.
+> **Total Attempts**: Total count of workouts logged.
+> **Personal Best**: The maximum duration achieved.
+> **Total Time**: Cumulative time spent in the plank position.
+> **Average Duration**: A key metric for assessing stamina growth.
 
 * <img width="325" height="343" alt="Plank Statistics" src="https://github.com/user-attachments/assets/0c2c6b7b-b987-45a3-8644-3ab99eea6afd" />
 
@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/c8e3476b-849f-4829-920e-a9d662fbe3af
 
 https://github.com/user-attachments/assets/934cac18-c5b0-4ece-a3ad-78f46c71d301
 
-** 1. Session Initiation
+## 1. Session Initiation
 
 * **Description**: The entry point for organizing a group yoga session.
 
@@ -82,6 +82,6 @@ https://github.com/user-attachments/assets/934cac18-c5b0-4ece-a3ad-78f46c71d301
 
 * **Description**: The "Wait-and-See" logic for group formation.
 
-* **Functionality**: If the minimum number of participants is not met, the bot keeps the session in a "Pending" or "Not Confirmed" state. This visual feedback helps the community see how many more people are needed to make the session happen, encouraging others to join.
+* **Functionality**: If the minimum number of participants is not met, the bot keeps the session in a "I'm in" or "Not Going" state. This visual feedback helps the community see how many more people are needed to make the session happen, encouraging others to join.
 
 * <img width="368" height="330" alt="Session not confirmed" src="https://github.com/user-attachments/assets/c823d9d6-d09c-4309-a180-5d91fb4f7478" />
